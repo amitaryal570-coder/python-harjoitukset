@@ -1,0 +1,58 @@
+# import math
+
+# radius_of_the_circle = float(input("Enter the radius of the circle: "))
+# side_of_square = float(input("Enter the side length of the square: "))
+
+# area_of_circle = math.pi * (radius_of_the_circle** 2)
+# area_of_square = side_of_square ** 2
+
+# print(f"Area of the circle: {area_of_circle: .2f}")
+# print(f"Area of the square: {area_of_square: .2f}")
+
+
+# # Ex 2
+# # 1. ask user for amount of fruits in kilograms ( bananas, apples, oranges)
+# # 2. calculate the price of each fruit based on price per kilogram
+# # 3. calculate and display each fruit
+# # separately and the total price of all fruits
+
+
+# # fruit prices in kilograms
+# banana_price_per_kg = 1.5
+# apple_price_per_kg = 2.0
+# orange_price_per_kg = 1.8
+
+# banana_amount = float(input("Enter the amount of bananas in kilograms: "))
+# apple_amount = float(input("Enter the amount of apples in kilograms: "))
+# orange_amount = float(input("Enter the amount of oranges in kilograms: "))
+
+# banana_total_price = banana_amount * banana_price_per_kg
+# apple_total_price = apple_amount * apple_price_per_kg
+# orange_total_price = orange_amount * orange_price_per_kg
+
+# print(f"Total price of bananas: {banana_total_price: .2f} euros")
+# print(f"Total price of apples: {apple_total_price: .2f} euros")
+# print(f"Total price of oranges: {orange_total_price: .2f} euros")
+# print(f"Total price of all fruits: {banana_total_price + apple_total_price + orange_total_price: .2f} euros")
+
+
+
+# EX 3 
+# random kirjasto 
+#roll two dice randomly. One dice is 1-6, the other is 1-20
+# print the result of both dice
+# calculate and print the sum of both dice
+
+import random
+
+
+dice1 = random.randint(1, 6)
+dice2 = random.randint(1, 20)
+
+
+print(f"Result of the first dice: {dice1}")
+print(f"Result of the second dice: {dice2}")
+
+total_sum = dice1 + dice2
+
+print(f"Sum of both dice: {total_sum}")
